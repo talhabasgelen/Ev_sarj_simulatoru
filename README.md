@@ -29,7 +29,7 @@ Elektrikli aracın evde AC wallbox ile şarjında, 3 zamanlı tarifeye göre en 
 | Puant | 17:00 - 22:00 |
 | Gece | 22:00 - 06:00 |
 
-Uygulamadaki fiyatlar örnek değerlerdir.
+Fiyatlar: 4 Nisan 2026 tarifesi, mesken, vergiler dahil (TL/kWh): Gündüz 4,92 / Puant 7,00 / Gece 3,26 .
 
 ## Kullanılan Araçlar
 Python, Streamlit, Plotly
