@@ -11,11 +11,11 @@ eta = st.sidebar.slider("Verim (%)", 70, 100, 90) / 100
 gelis = st.sidebar.slider("Fişe takma saati", 0, 23, 18)
 cikis = st.sidebar.slider("Evden çıkış saati", 0, 23, 8)
 
-st.sidebar.header("Tarife (TL/kWh) - örnek değerler")
+st.sidebar.header("Tarife (TL/kWh) - vergiler dahil")
 fiyat = {
-    "Gündüz": st.sidebar.number_input("Gündüz 06-17", 0.0, 20.0, 3.0),
-    "Puant": st.sidebar.number_input("Puant 17-22", 0.0, 20.0, 4.5),
-    "Gece": st.sidebar.number_input("Gece 22-06", 0.0, 20.0, 1.8),
+     "Gündüz": st.sidebar.number_input("Gündüz 06-17", 0.0, 20.0, 4.92),
+    "Puant": st.sidebar.number_input("Puant 17-22", 0.0, 20.0, 7.00),
+    "Gece": st.sidebar.number_input("Gece 22-06", 0.0, 20.0, 3.26),
 }
 
 def dilim(dakika):
